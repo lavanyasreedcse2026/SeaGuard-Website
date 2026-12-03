@@ -1,0 +1,1345 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+        content="SeaGuard - Smart GPS-Based Sea Safety System. An ESP32 and GPS-based educational prototype developed at Chennai Institute of Technology.">
+
+    <title>SeaGuard | Smart GPS-Based Sea Safety System</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Outfit:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- PRELOADER -->
+    <div class="preloader" id="preloader">
+        <div class="loader-wave"></div>
+        <h2>SEAGUARD</h2>
+        <p>Preparing your journey...</p>
+    </div>
+
+    <!-- HEADER -->
+    <header class="header" id="header">
+        <nav class="navbar container">
+
+            <a href="#home" class="logo">
+                <span class="logo-symbol">S</span>
+                <span class="logo-name">SEA<span>GUARD</span></span>
+            </a>
+
+            <button class="menu-toggle" id="menuToggle"
+                aria-label="Open navigation" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#objectives" class="nav-link">Objectives</a></li>
+                <li><a href="#components" class="nav-link">Components</a></li>
+                <li><a href="#circuit" class="nav-link">Circuit</a></li>
+                <li><a href="#working" class="nav-link">Working</a></li>
+                <li><a href="#applications" class="nav-link">Applications</a></li>
+                <li><a href="#team" class="nav-link">Team</a></li>
+            </ul>
+
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- HERO SECTION -->
+        <section class="hero" id="home">
+
+            <div class="hero-background"></div>
+            <div class="hero-overlay"></div>
+
+            <div class="container hero-container">
+
+                <div class="hero-content reveal">
+
+                    <span class="section-tag">
+                        <span class="tag-dot"></span>
+                        ENGINEERING INNOVATION PROJECT
+                    </span>
+
+                    <h1>
+                        A Smarter Approach
+                        To <span class="gradient-text">Sea Safety.</span>
+                    </h1>
+
+                    <p class="hero-description">
+                        Introducing SeaGuard — a smart GPS-based sea safety
+                        prototype integrating location awareness and
+                        alert indication through embedded technology.
+                    </p>
+
+                    <div class="hero-actions">
+                        <a href="#about" class="btn btn-primary">
+                            Discover SeaGuard <span>→</span>
+                        </a>
+
+                        <a href="#working" class="btn btn-secondary">
+                            Explore How It Works
+                        </a>
+                    </div>
+
+                    <div class="hero-details">
+                        <div class="hero-detail">
+                            <strong>ESP32</strong>
+                            <span>Microcontroller</span>
+                        </div>
+
+                        <div class="hero-detail">
+                            <strong>NEO-6M</strong>
+                            <span>GPS Module</span>
+                        </div>
+
+                        <div class="hero-detail">
+                            <strong>SMART</strong>
+                            <span>Alert Indication</span>
+                        </div>
+                    </div>
+
+                </div>
+
+                <div class="hero-card reveal">
+                    <div class="radar">
+                        <div class="radar-ring ring-one"></div>
+                        <div class="radar-ring ring-two"></div>
+                        <div class="radar-ring ring-three"></div>
+                        <div class="radar-sweep"></div>
+                        <div class="radar-center">SG</div>
+                        <span class="radar-point point-one"></span>
+                        <span class="radar-point point-two"></span>
+                    </div>
+
+                    <div class="radar-caption">
+                        <span class="live-dot"></span>
+                        LOCATION-AWARE SYSTEM CONCEPT
+                    </div>
+                </div>
+
+            </div>
+
+            <a href="#about" class="scroll-indicator">
+                <span>SCROLL TO EXPLORE</span>
+                <span class="scroll-arrow">↓</span>
+            </a>
+
+        </section>
+
+        <!-- PROJECT INTRODUCTION -->
+        <section class="section about-section" id="about">
+
+            <div class="container">
+
+                <div class="section-heading reveal">
+                    <span class="section-label">01 / INTRODUCTION</span>
+                    <h2>Understanding <span>SeaGuard</span></h2>
+                    <p>
+                        Technology-driven awareness for a safer
+                        maritime environment.
+                    </p>
+                </div>
+
+                <div class="about-grid">
+
+                    <div class="about-text reveal">
+
+                        <h3>Bringing GPS and Embedded Technology Together</h3>
+
+                        <p>
+                            SeaGuard is a student-developed smart sea safety
+                            prototype designed around GPS technology and an
+                            ESP32 microcontroller.
+                        </p>
+
+                        <p>
+                            The system demonstrates how geographical
+                            location information can be received, processed
+                            and used as part of a basic alert indication
+                            mechanism.
+                        </p>
+
+                        <p>
+                            By combining a GPS module, controller, LEDs
+                            and a buzzer, the project introduces an
+                            accessible approach to understanding embedded
+                            systems in maritime safety applications.
+                        </p>
+
+                        <p>
+                            The project focuses on practical electronics,
+                            hardware integration, programming and
+                            system-level understanding.
+                        </p>
+
+                        <a href="#components" class="text-link">
+                            Explore the technology <span>→</span>
+                        </a>
+
+                    </div>
+
+                    <div class="about-visual reveal">
+                        <div class="about-image-card">
+                            <div class="ocean-icon">🌊</div>
+                            <h3>SeaGuard</h3>
+                            <p>Smart GPS-Based Sea Safety System</p>
+                            <div class="image-card-line"></div>
+                            <span>DESIGNED FOR LEARNING AND INNOVATION</span>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+        <!-- PROJECT OVERVIEW -->
+        <section class="section overview-section">
+
+            <div class="container">
+
+                <div class="section-heading reveal">
+                    <span class="section-label">02 / PROJECT OVERVIEW</span>
+                    <h2>Project at a <span>Glance</span></h2>
+                    <p>A connected system built using essential embedded components.</p>
+                </div>
+
+                <div class="overview-grid">
+
+                    <article class="overview-card reveal">
+                        <span class="card-number">01</span>
+                        <div class="card-icon">📍</div>
+                        <h3>Location Awareness</h3>
+                        <p>
+                            GPS technology receives geographical
+                            positioning information from satellites.
+                        </p>
+                    </article>
+
+                    <article class="overview-card reveal">
+                        <span class="card-number">02</span>
+                        <div class="card-icon">⚙️</div>
+                        <h3>Data Processing</h3>
+                        <p>
+                            The ESP32 acts as the central controller
+                            for processing the received information.
+                        </p>
+                    </article>
+
+                    <article class="overview-card reveal">
+                        <span class="card-number">03</span>
+                        <div class="card-icon">🔔</div>
+                        <h3>Alert Indication</h3>
+                        <p>
+                            Programmed conditions can control visual
+                            and audible alert indicators.
+                        </p>
+                    </article>
+
+                </div>
+
+            </div>
+        </section>
+
+        <!-- OBJECTIVES -->
+        <section class="section objectives-section" id="objectives">
+
+            <div class="container">
+
+                <div class="section-heading reveal">
+                    <span class="section-label">03 / PROJECT OBJECTIVES</span>
+                    <h2>What We Aim <span>To Achieve</span></h2>
+                    <p>
+                        The key goals behind the development of SeaGuard.
+                    </p>
+                </div>
+
+                <div class="objectives-grid">
+
+                    <div class="objective-item reveal">
+                        <span>01</span>
+                        <div>
+                            <h3>GPS Integration</h3>
+                            <p>
+                                Integrate a GPS module to receive
+                                geographical location information.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="objective-item reveal">
+                        <span>02</span>
+                        <div>
+                            <h3>Embedded Processing</h3>
+                            <p>
+                                Use ESP32 to process information
+                                through programmed instructions.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="objective-item reveal">
+                        <span>03</span>
+                        <div>
+                            <h3>Alert Mechanism</h3>
+                            <p>
+                                Demonstrate alert indication using
+                                LED and buzzer outputs.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="objective-item reveal">
+                        <span>04</span>
+                        <div>
+                            <h3>Hardware Integration</h3>
+                            <p>
+                                Connect different electronic modules
+                                into one functional prototype.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="objective-item reveal">
+                        <span>05</span>
+                        <div>
+                            <h3>Practical Learning</h3>
+                            <p>
+                                Apply programming, electronics and
+                                system design concepts.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="objective-item reveal">
+                        <span>06</span>
+                        <div>
+                            <h3>Future Development</h3>
+                            <p>
+                                Establish a foundation for advanced
+                                maritime monitoring features.
+                            </p>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+        <!-- COMPONENTS -->
+        <section class="section components-section" id="components">
+
+            <div class="container">
+
+                <div class="section-heading reveal">
+                    <span class="section-label">04 / HARDWARE ARCHITECTURE</span>
+                    <h2>Core <span>Components</span></h2>
+                    <p>
+                        The essential electronic elements powering
+                        the SeaGuard prototype.
+                    </p>
+                </div>
+
+                <div class="components-grid">
+
+                    <article class="component-card reveal">
+                        <div class="component-icon">🧠</div>
+                        <span class="component-type">CONTROL UNIT</span>
+                        <h3>ESP32 Development Board</h3>
+                        <p>
+                            The ESP32 serves as the central processing
+                            unit. It executes the programmed instructions
+                            and manages connected input and output devices.
+                        </p>
+                        <div class="component-footer">Microcontroller</div>
+                    </article>
+
+                    <article class="component-card reveal">
+                        <div class="component-icon">🛰️</div>
+                        <span class="component-type">POSITIONING UNIT</span>
+                        <h3>NEO-6M GPS Module</h3>
+                        <p>
+                            The GPS receiver obtains satellite signals
+                            and provides positioning information such
+                            as latitude and longitude when a valid fix
+                            is available.
+                        </p>
+                        <div class="component-footer">GPS Receiver</div>
+                    </article>
+
+                    <article class="component-card reveal">
+                        <div class="component-icon">💡</div>
+                        <span class="component-type">VISUAL OUTPUT</span>
+                        <h3>LED Indicators</h3>
+                        <p>
+                            LEDs provide visual indication based on
+                            the output conditions defined in the
+                            microcontroller program.
+                        </p>
+                        <div class="component-footer">Visual Indicator</div>
+                    </article>
+
+                    <article class="component-card reveal">
+                        <div class="component-icon">🔊</div>
+                        <span class="component-type">AUDIO OUTPUT</span>
+                        <h3>Buzzer</h3>
+                        <p>
+                            The buzzer provides an audible indication
+                            when the corresponding programmed output
+                            condition is activated.
+                        </p>
+                        <div class="component-footer">Sound Indicator</div>
+                    </article>
+
+                    <article class="component-card reveal">
+                        <div class="component-icon">🔌</div>
+                        <span class="component-type">CIRCUIT ELEMENT</span>
+                        <h3>Resistor</h3>
+                        <p>
+                            The resistor is used in the LED circuit
+                            to limit current and help protect the
+                            connected electronic component.
+                        </p>
+                        <div class="component-footer">Current Limiting</div>
+                    </article>
+
+                    <article class="component-card reveal">
+                        <div class="component-icon">⚡</div>
+                        <span class="component-type">POWER SOURCE</span>
+                        <h3>Power Supply</h3>
+                        <p>
+                            Provides the electrical energy required
+                            for the controller and connected modules,
+                            within their supported voltage ratings.
+                        </p>
+                        <div class="component-footer">Power Management</div>
+                    </article>
+
+                    <article class="component-card reveal">
+                        <div class="component-icon">▦</div>
+                        <span class="component-type">PROTOTYPING</span>
+                        <h3>Breadboard</h3>
+                        <p>
+                            Provides a convenient platform for
+                            assembling and testing the electronic
+                            circuit without permanent soldering.
+                        </p>
+                        <div class="component-footer">Circuit Platform</div>
+                    </article>
+
+                    <article class="component-card reveal">
+                        <div class="component-icon">〰️</div>
+                        <span class="component-type">CONNECTIONS</span>
+                        <h3>Jumper Wires</h3>
+                        <p>
+                            Jumper wires establish electrical
+                            connections between the ESP32, GPS module
+                            and output components.
+                        </p>
+                        <div class="component-footer">Interconnection</div>
+                    </article>
+
+                    <article class="component-card reveal">
+                        <div class="component-icon">🛡️</div>
+                        <span class="component-type">ENCLOSURE</span>
+                        <h3>Protective Enclosure</h3>
+                        <p>
+                            A suitable enclosure can help protect
+                            the assembled prototype from environmental
+                            exposure during demonstrations.
+                        </p>
+                        <div class="component-footer">Physical Protection</div>
+                    </article>
+
+                </div>
+
+            </div>
+        </section>
+
+        <!-- CIRCUIT -->
+        <section class="section circuit-section" id="circuit">
+
+            <div class="container">
+
+                <div class="section-heading reveal">
+                    <span class="section-label">05 / CIRCUIT DESIGN</span>
+                    <h2>Understanding the <span>Connections</span></h2>
+                    <p>
+                        How the individual electronic components
+                        communicate within the prototype.
+                    </p>
+                </div>
+
+                <div class="circuit-layout">
+
+                    <div class="circuit-description reveal">
+
+                        <h3>A Connected Electronic System</h3>
+
+                        <p>
+                            The ESP32 acts as the central unit of the
+                            circuit. The GPS module communicates with
+                            the controller through serial communication.
+                        </p>
+
+                        <p>
+                            The power and ground connections provide
+                            the required electrical supply and a
+                            common reference for the circuit.
+                        </p>
+
+                        <p>
+                            LED and buzzer outputs are connected to
+                            the controller and operate according to
+                            the logic defined in the program.
+                        </p>
+
+                        <div class="circuit-note">
+                            <strong>Connection note</strong>
+                            <p>
+                                Actual GPIO numbers depend on the
+                                assembled circuit and program. Check
+                                the physical wiring before assigning
+                                pin numbers in this documentation.
+                            </p>
+                        </div>
+
+                    </div>
+
+                    <div class="connection-panel reveal">
+
+                        <h3>Connection Overview</h3>
+
+                        <div class="connection-row">
+                            <span class="connection-label">GPS VCC</span>
+                            <span class="connection-arrow">→</span>
+                            <span class="connection-target">Compatible power supply</span>
+                        </div>
+
+                        <div class="connection-row">
+                            <span class="connection-label">GPS GND</span>
+                            <span class="connection-arrow">→</span>
+                            <span class="connection-target">Common GND</span>
+                        </div>
+
+                        <div class="connection-row">
+                            <span class="connection-label">GPS TX</span>
+                            <span class="connection-arrow">→</span>
+                            <span class="connection-target">ESP32 RX pin</span>
+                        </div>
+
+                        <div class="connection-row">
+                            <span class="connection-label">GPS RX</span>
+                            <span class="connection-arrow">→</span>
+                            <span class="connection-target">ESP32 TX pin</span>
+                        </div>
+
+                        <div class="connection-row">
+                            <span class="connection-label">LED Anode</span>
+                            <span class="connection-arrow">→</span>
+                            <span class="connection-target">Resistor and output pin</span>
+                        </div>
+
+                        <div class="connection-row">
+                            <span class="connection-label">LED Cathode</span>
+                            <span class="connection-arrow">→</span>
+                            <span class="connection-target">GND</span>
+                        </div>
+
+                        <div class="connection-row">
+                            <span class="connection-label">Buzzer</span>
+                            <span class="connection-arrow">→</span>
+                            <span class="connection-target">Suitable control output and return</span>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+        <!-- SYSTEM ARCHITECTURE -->
+        <section class="section architecture-section">
+
+            <div class="container">
+
+                <div class="section-heading reveal">
+                    <span class="section-label">06 / SYSTEM ARCHITECTURE</span>
+                    <h2>How the System is <span>Organised</span></h2>
+                    <p>
+                        A simplified view of information flow
+                        throughout the SeaGuard prototype.
+                    </p>
+                </div>
+
+                <div class="architecture-flow reveal">
+
+                    <div class="architecture-node">
+                        <span>🛰️</span>
+                        <h3>GPS Satellites</h3>
+                        <p>Satellite signals</p>
+                    </div>
+
+                    <div class="flow-arrow">→</div>
+
+                    <div class="architecture-node">
+                        <span>📍</span>
+                        <h3>GPS Module</h3>
+                        <p>Location reception</p>
+                    </div>
+
+                    <div class="flow-arrow">→</div>
+
+                    <div class="architecture-node highlight-node">
+                        <span>🧠</span>
+                        <h3>ESP32</h3>
+                        <p>Data processing</p>
+                    </div>
+
+                    <div class="flow-arrow">→</div>
+
+                    <div class="architecture-node">
+                        <span>🔔</span>
+                        <h3>Output Devices</h3>
+                        <p>LED and buzzer</p>
+                    </div>
+
+                </div>
+
+                <p class="architecture-caption">
+                    Conceptual system flow — not a physical wiring diagram.
+                </p>
+
+            </div>
+        </section>
+
+        <!-- WORKING PRINCIPLE -->
+        <section class="section working-section" id="working">
+
+            <div class="container">
+
+                <div class="section-heading reveal">
+                    <span class="section-label">07 / WORKING PRINCIPLE</span>
+                    <h2>The Technology <span>Behind SeaGuard</span></h2>
+                    <p>
+                        A step-by-step explanation of the prototype's
+                        operating sequence.
+                    </p>
+                </div>
+
+                <div class="timeline">
+
+                    <article class="timeline-item reveal">
+                        <span class="timeline-number">01</span>
+                        <div class="timeline-content">
+                            <h3>System Initialization</h3>
+                            <p>
+                                The ESP32 starts the programmed process
+                                and prepares the connected modules
+                                for operation.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="timeline-item reveal">
+                        <span class="timeline-number">02</span>
+                        <div class="timeline-content">
+                            <h3>GPS Signal Reception</h3>
+                            <p>
+                                The NEO-6M GPS module receives satellite
+                                signals and attempts to determine
+                                its geographical position.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="timeline-item reveal">
+                        <span class="timeline-number">03</span>
+                        <div class="timeline-content">
+                            <h3>Location Data Transfer</h3>
+                            <p>
+                                The GPS module sends available location
+                                information to the ESP32 through
+                                serial communication.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="timeline-item reveal">
+                        <span class="timeline-number">04</span>
+                        <div class="timeline-content">
+                            <h3>Information Processing</h3>
+                            <p>
+                                The controller reads the received
+                                information and applies the conditions
+                                defined in the program.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="timeline-item reveal">
+                        <span class="timeline-number">05</span>
+                        <div class="timeline-content">
+                            <h3>Output Indication</h3>
+                            <p>
+                                The connected LED and buzzer can
+                                provide visual or audible indications
+                                based on programmed conditions.
+                            </p>
+                        </div>
+                    </article>
+
+                </div>
+
+            </div>
+        </section>
+
+        <!-- SOFTWARE -->
+        <section class="section software-section">
+
+            <div class="container">
+
+                <div class="section-heading reveal">
+                    <span class="section-label">08 / SOFTWARE AND LOGIC</span>
+                    <h2>The Intelligence <span>Inside</span></h2>
+                    <p>
+                        The software coordinates communication,
+                        processing and output control.
+                    </p>
+                </div>
+
+                <div class="software-grid">
+
+                    <div class="software-card reveal">
+                        <span class="software-icon">⌨️</span>
+                        <h3>Embedded Programming</h3>
+                        <p>
+                            Program instructions define how the
+                            microcontroller initializes modules,
+                            reads information and controls outputs.
+                        </p>
+                    </div>
+
+                    <div class="software-card reveal">
+                        <span class="software-icon">🔄</span>
+                        <h3>Serial Communication</h3>
+                        <p>
+                            Serial communication allows the GPS
+                            receiver and ESP32 to exchange data.
+                        </p>
+                    </div>
+
+                    <div class="software-card reveal">
+                        <span class="software-icon">⚙️</span>
+                        <h3>Conditional Logic</h3>
+                        <p>
+                            Programmed conditions determine the
+                            appropriate response from the connected
+                            output devices.
+                        </p>
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+        <!-- APPLICATIONS -->
+        <section class="section applications-section" id="applications">
+
+            <div class="container">
+
+                <div class="section-heading reveal">
+                    <span class="section-label">09 / APPLICATION AREAS</span>
+                    <h2>Where This Technology <span>Can Help</span></h2>
+                    <p>
+                        Potential areas where GPS-based awareness
+                        and alert technologies can be explored.
+                    </p>
+                </div>
+
+                <div class="applications-grid">
+
+                    <article class="application-card reveal">
+                        <div class="application-icon">🚤</div>
+                        <h3>Small Boat Monitoring</h3>
+                        <p>
+                            GPS-based location awareness can support
+                            monitoring concepts for small vessels.
+                        </p>
+                    </article>
+
+                    <article class="application-card reveal">
+                        <div class="application-icon">🎣</div>
+                        <h3>Fishing Communities</h3>
+                        <p>
+                            Similar systems can be explored as part
+                            of technology solutions for fishing
+                            community awareness.
+                        </p>
+                    </article>
+
+                    <article class="application-card reveal">
+                        <div class="application-icon">🌊</div>
+                        <h3>Maritime Awareness</h3>
+                        <p>
+                            Location-related information can contribute
+                            to maritime monitoring and awareness systems.
+                        </p>
+                    </article>
+
+                    <article class="application-card reveal">
+                        <div class="application-icon">🔬</div>
+                        <h3>Educational Research</h3>
+                        <p>
+                            The prototype offers practical learning
+                            in GPS, embedded programming and electronics.
+                        </p>
+                    </article>
+
+                    <article class="application-card reveal">
+                        <div class="application-icon">🧭</div>
+                        <h3>Navigation Concepts</h3>
+                        <p>
+                            GPS data processing provides a foundation
+                            for exploring navigation-related systems.
+                        </p>
+                    </article>
+
+                    <article class="application-card reveal">
+                        <div class="application-icon">🛟</div>
+                        <h3>Safety Technology Research</h3>
+                        <p>
+                            The project can act as a starting point
+                            for developing and evaluating additional
+                            safety-related features.
+                        </p>
+                    </article>
+
+                </div>
+
+            </div>
+        </section>
+
+        <!-- STAKEHOLDERS -->
+        <section class="section stakeholders-section">
+
+            <div class="container">
+
+                <div class="section-heading reveal">
+                    <span class="section-label">10 / STAKEHOLDERS</span>
+                    <h2>Designed Around <span>People</span></h2>
+                    <p>
+                        Groups who may benefit from further development
+                        of location-awareness technology.
+                    </p>
+                </div>
+
+                <div class="stakeholder-grid">
+
+                    <div class="stakeholder-item reveal">
+                        <span>01</span>
+                        <h3>Fisherfolk</h3>
+                        <p>
+                            A potential user group for future
+                            maritime awareness solutions.
+                        </p>
+                    </div>
+
+                    <div class="stakeholder-item reveal">
+                        <span>02</span>
+                        <h3>Boat Operators</h3>
+                        <p>
+                            Could use more advanced location-based
+                            monitoring solutions.
+                        </p>
+                    </div>
+
+                    <div class="stakeholder-item reveal">
+                        <span>03</span>
+                        <h3>Coastal Communities</h3>
+                        <p>
+                            May benefit from accessible safety
+                            technology initiatives.
+                        </p>
+                    </div>
+
+                    <div class="stakeholder-item reveal">
+                        <span>04</span>
+                        <h3>Researchers</h3>
+                        <p>
+                            Can explore GPS, embedded systems
+                            and maritime applications.
+                        </p>
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+        <!-- BENEFITS -->
+        <section class="section benefits-section">
+
+            <div class="container">
+
+                <div class="section-heading reveal">
+                    <span class="section-label">11 / PROJECT BENEFITS</span>
+                    <h2>Why <span>SeaGuard Matters</span></h2>
+                    <p>
+                        The educational and technical value of
+                        developing the prototype.
+                    </p>
+                </div>
+
+                <div class="benefits-layout">
+
+                    <div class="benefit-main reveal">
+                        <span class="benefit-symbol">✦</span>
+                        <h3>Practical Innovation Through Embedded Technology</h3>
+                        <p>
+                            SeaGuard brings together multiple concepts
+                            in electronics and programming into a
+                            single working prototype.
+                        </p>
+                    </div>
+
+                    <div class="benefit-list">
+
+                        <div class="benefit-item reveal">
+                            <span>✓</span>
+                            <div>
+                                <h3>Hands-on Learning</h3>
+                                <p>Experience with real electronic components.</p>
+                            </div>
+                        </div>
+
+                        <div class="benefit-item reveal">
+                            <span>✓</span>
+                            <div>
+                                <h3>Modular Design</h3>
+                                <p>Separate components perform specific roles.</p>
+                            </div>
+                        </div>
+
+                        <div class="benefit-item reveal">
+                            <span>✓</span>
+                            <div>
+                                <h3>Expandable Platform</h3>
+                                <p>Provides a foundation for future improvements.</p>
+                            </div>
+                        </div>
+
+                        <div class="benefit-item reveal">
+                            <span>✓</span>
+                            <div>
+                                <h3>Affordable Prototyping</h3>
+                                <p>Uses accessible development components.</p>
+                            </div>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+        <!-- LIMITATIONS -->
+        <section class="section limitations-section">
+
+            <div class="container">
+
+                <div class="section-heading reveal">
+                    <span class="section-label">12 / CURRENT LIMITATIONS</span>
+                    <h2>Understanding the <span>Boundaries</span></h2>
+                    <p>
+                        Recognising the current prototype's limitations
+                        is an important part of responsible engineering.
+                    </p>
+                </div>
+
+                <div class="limitations-grid">
+
+                    <div class="limitation-card reveal">
+                        <h3>GPS Availability</h3>
+                        <p>
+                            GPS reception can be affected by surroundings,
+                            antenna placement and satellite visibility.
+                        </p>
+                    </div>
+
+                    <div class="limitation-card reveal">
+                        <h3>Limited Communication</h3>
+                        <p>
+                            The current prototype does not establish
+                            a complete remote emergency communication
+                            service.
+                        </p>
+                    </div>
+
+                    <div class="limitation-card reveal">
+                        <h3>Environmental Protection</h3>
+                        <p>
+                            A prototype requires suitable waterproofing
+                            and environmental testing before practical
+                            outdoor deployment.
+                        </p>
+                    </div>
+
+                    <div class="limitation-card reveal">
+                        <h3>Power Management</h3>
+                        <p>
+                            Extended operation requires suitable
+                            power planning and battery evaluation.
+                        </p>
+                    </div>
+
+                </div>
+
+                <div class="safety-disclaimer reveal">
+                    <strong>Important safety statement</strong>
+                    <p>
+                        SeaGuard is an educational prototype. It is
+                        not certified maritime safety equipment and
+                        must not replace approved navigation,
+                        communication or emergency systems.
+                    </p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- FUTURE SCOPE -->
+        <section class="section future-section">
+
+            <div class="container">
+
+                <div class="section-heading reveal">
+                    <span class="section-label">13 / FUTURE DEVELOPMENT</span>
+                    <h2>Looking Beyond <span>Today's Prototype</span></h2>
+                    <p>
+                        Potential enhancements for future versions
+                        of the SeaGuard concept.
+                    </p>
+                </div>
+
+                <div class="future-grid">
+
+                    <article class="future-card reveal">
+                        <span>01</span>
+                        <h3>Wireless Communication</h3>
+                        <p>
+                            Explore reliable communication methods
+                            for sharing location information remotely.
+                        </p>
+                    </article>
+
+                    <article class="future-card reveal">
+                        <span>02</span>
+                        <h3>Live Monitoring Interface</h3>
+                        <p>
+                            Develop a dashboard to display received
+                            location data and system status.
+                        </p>
+                    </article>
+
+                    <article class="future-card reveal">
+                        <span>03</span>
+                        <h3>Advanced Alert System</h3>
+                        <p>
+                            Investigate additional alert mechanisms
+                            with appropriate testing and validation.
+                        </p>
+                    </article>
+
+                    <article class="future-card reveal">
+                        <span>04</span>
+                        <h3>Weather Integration</h3>
+                        <p>
+                            Explore the use of trusted weather data
+                            services as an additional information source.
+                        </p>
+                    </article>
+
+                    <article class="future-card reveal">
+                        <span>05</span>
+                        <h3>Improved Enclosure</h3>
+                        <p>
+                            Design a durable enclosure suitable
+                            for controlled environmental testing.
+                        </p>
+                    </article>
+
+                    <article class="future-card reveal">
+                        <span>06</span>
+                        <h3>Extended Testing</h3>
+                        <p>
+                            Evaluate reliability, power consumption,
+                            GPS performance and alert behaviour.
+                        </p>
+                    </article>
+
+                </div>
+
+            </div>
+        </section>
+
+        <!-- PROJECT DEVELOPMENT -->
+        <section class="section development-section">
+
+            <div class="container">
+
+                <div class="section-heading reveal">
+                    <span class="section-label">14 / DEVELOPMENT JOURNEY</span>
+                    <h2>From Idea to <span>Prototype</span></h2>
+                    <p>
+                        The stages involved in developing the SeaGuard project.
+                    </p>
+                </div>
+
+                <div class="development-steps">
+
+                    <div class="development-step reveal">
+                        <span>01</span>
+                        <h3>Problem Identification</h3>
+                        <p>Understanding the need for sea safety awareness.</p>
+                    </div>
+
+                    <div class="development-step reveal">
+                        <span>02</span>
+                        <h3>Planning</h3>
+                        <p>Identifying the components and project objectives.</p>
+                    </div>
+
+                    <div class="development-step reveal">
+                        <span>03</span>
+                        <h3>Circuit Assembly</h3>
+                        <p>Connecting the controller, GPS and output devices.</p>
+                    </div>
+
+                    <div class="development-step reveal">
+                        <span>04</span>
+                        <h3>Programming</h3>
+                        <p>Developing the embedded control logic.</p>
+                    </div>
+
+                    <div class="development-step reveal">
+                        <span>05</span>
+                        <h3>Testing</h3>
+                        <p>Checking the connections and prototype behaviour.</p>
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+        <!-- GALLERY -->
+        <section class="section gallery-section" id="gallery">
+
+            <div class="container">
+
+                <div class="section-heading reveal">
+                    <span class="section-label">15 / PROJECT GALLERY</span>
+                    <h2>Inside the <span>SeaGuard Project</span></h2>
+                    <p>
+                        A space for documenting the actual prototype,
+                        circuit and project development.
+                    </p>
+                </div>
+
+                <div class="gallery-grid">
+
+                    <div class="gallery-placeholder gallery-large reveal">
+                        <span>01</span>
+                        <div>
+                            <strong>Prototype Overview</strong>
+                            <p>Add your actual project photograph here</p>
+                        </div>
+                    </div>
+
+                    <div class="gallery-placeholder reveal">
+                        <span>02</span>
+                        <div>
+                            <strong>Circuit Assembly</strong>
+                            <p>Add your circuit photograph here</p>
+                        </div>
+                    </div>
+
+                    <div class="gallery-placeholder reveal">
+                        <span>03</span>
+                        <div>
+                            <strong>GPS Module</strong>
+                            <p>Add your GPS photograph here</p>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+        <!-- TEAM -->
+        <section class="section team-section" id="team">
+
+            <div class="container">
+
+                <div class="section-heading reveal">
+                    <span class="section-label">16 / OUR TEAM</span>
+                    <h2>The Minds Behind <span>SeaGuard</span></h2>
+                    <p>
+                        A collaborative student project driven by
+                        engineering, creativity and innovation.
+                    </p>
+                </div>
+
+                <div class="team-grid">
+
+                    <article class="team-card reveal">
+                        <div class="team-avatar">LS</div>
+                        <span class="team-role">PROJECT TEAM MEMBER</span>
+                        <h3>Lavanya Sree D</h3>
+                        <p>SeaGuard Project Team</p>
+                        <div class="team-line"></div>
+                    </article>
+
+                    <article class="team-card featured-team reveal">
+                        <div class="team-avatar">MS</div>
+                        <span class="team-role">PROJECT TEAM MEMBER</span>
+                        <h3>Monifa S</h3>
+                        <p>SeaGuard Project Team</p>
+                        <div class="team-line"></div>
+                    </article>
+
+                    <article class="team-card reveal">
+                        <div class="team-avatar">SL</div>
+                        <span class="team-role">PROJECT TEAM MEMBER</span>
+                        <h3>Sharulatha B</h3>
+                        <p>SeaGuard Project Team</p>
+                        <div class="team-line"></div>
+                    </article>
+
+                </div>
+
+                <div class="college-panel reveal">
+                    <span class="college-label">PROJECT INSTITUTION</span>
+                    <h3>Chennai Institute of Technology</h3>
+                    <p>Department of Computer Science and Engineering</p>
+                    <span class="college-project">
+                        STUDENT ENGINEERING PROJECT — SEAGUARD
+                    </span>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- CONTACT / CLOSING -->
+        <section class="closing-section" id="contact">
+
+            <div class="closing-overlay"></div>
+
+            <div class="container closing-content reveal">
+
+                <span class="section-label">ENGINEERING FOR A BETTER TOMORROW</span>
+
+                <h2>
+                    Innovation Starts
+                    <span>With an Idea.</span>
+                </h2>
+
+                <p>
+                    SeaGuard represents our effort to apply embedded
+                    technology and GPS-based awareness to a real-world
+                    challenge through practical engineering.
+                </p>
+
+                <a href="#home" class="btn btn-primary">
+                    Back to Top ↑
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <div class="container">
+
+            <div class="footer-grid">
+
+                <div class="footer-brand">
+                    <a href="#home" class="logo">
+                        <span class="logo-symbol">S</span>
+                        <span class="logo-name">SEA<span>GUARD</span></span>
+                    </a>
+
+                    <p>
+                        Smart GPS-Based Sea Safety System.
+                        An educational embedded technology
+                        project developed at Chennai Institute
+                        of Technology.
+                    </p>
+                </div>
+
+                <div class="footer-column">
+                    <h3>Explore</h3>
+                    <a href="#about">About Project</a>
+                    <a href="#objectives">Objectives</a>
+                    <a href="#components">Components</a>
+                    <a href="#circuit">Circuit Design</a>
+                </div>
+
+                <div class="footer-column">
+                    <h3>Project</h3>
+                    <a href="#working">Working Principle</a>
+                    <a href="#applications">Applications</a>
+                    <a href="#gallery">Gallery</a>
+                    <a href="#team">Our Team</a>
+                </div>
+
+                <div class="footer-column">
+                    <h3>Institution</h3>
+                    <p>Chennai Institute of Technology</p>
+                    <p>Computer Science and Engineering</p>
+                    <p>SeaGuard Student Project</p>
+                </div>
+
+            </div>
+
+            <div class="footer-bottom">
+                <p>© <span id="currentYear"></span> SeaGuard Project. All rights reserved.</p>
+                <p>Designed with purpose. Built with innovation.</p>
+            </div>
+
+        </div>
+
+    </footer>
+
+    <button id="backToTop" class="back-to-top"
+        aria-label="Back to top">↑</button>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
